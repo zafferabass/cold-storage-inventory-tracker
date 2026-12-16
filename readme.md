@@ -8,11 +8,6 @@ A menu-driven console application built in C to manage incoming apple crate batc
 - **Stock-Validated Dispatch:** Deducts dispatched crates by Batch ID while preventing negative stock or over-dispatch errors.
 - **Persistent File Storage:** Automatically saves and reloads records via pipe-delimited formatting (`inventory.txt`).
 
-## C Concepts Implemented
-- Structures (`struct`) and arrays of structures
-- Modular functions and pass-by-reference pointers (`int *count`)
-- File I/O (`fopen`, `fscanf`, `fprintf`, `fclose`)
-- Buffered string input handling (`%[^\n]` and `%[^|]`)
 
 ## How to Compile and Run
 Open [OnlineGDB C Compiler](https://www.onlinegdb.com/online_c_compiler).
