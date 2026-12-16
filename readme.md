@@ -1,6 +1,6 @@
 # Cold Storage Inventory & Order Tracker (C Programming)
-
 A menu-driven console application built in C to manage incoming apple crate batches, monitor cold-storage stock levels, process client dispatch orders, and persist records across sessions using text file handling.
+
 
 ## Features
 - **Batch Logging:** Records Batch ID, apple variety, grower/client name, and crate quantity using custom `struct` records.
