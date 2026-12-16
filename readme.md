@@ -15,7 +15,6 @@ A menu-driven console application built in C to manage incoming apple crate batc
 - Buffered string input handling (`%[^\n]` and `%[^|]`)
 
 ## How to Compile and Run
-```bash
-gcc tracker.c -o tracker
-./tracker
-```
+Open [OnlineGDB C Compiler](https://www.onlinegdb.com/online_c_compiler).
+Paste the code from `tracker.c` into the editor and click **Run**.
+Follow the on-screen menu to add batches, check inventory, or dispatch crates (records save automatically to `inventory.txt`).
