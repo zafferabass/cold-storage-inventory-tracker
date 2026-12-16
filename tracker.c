@@ -1,6 +1,5 @@
 #include <stdio.h>
 #include <string.h>
-
 #define MAX_BATCHES 100
 #define FILE_NAME "inventory.txt"
 
